@@ -1,0 +1,22 @@
+CREATE TABLE students (
+student_id NUMBER PRIMARY KEY,
+registration VARCHAR2(50) UNIQUE,
+first_name VARCHAR2(50) NOT NULL,
+last_name VARCHAR2(50) NOT NULL,
+gender CHAR(1) NOT NULL CHECK (gender IN ('M', 'F'))
+);
+
+
+
+CREATE TABLE attendance (
+    attendance_id NUMBER PRIMARY KEY,
+    student_id NUMBER NOT NULL,
+    att_date DATE NOT NULL,
+    status CHAR(1) NOT NULL,
+    
+    CONSTRAINT fk_attendance_student
+        FOREIGN KEY (student_id) 
+        REFERENCES students(student_id),
+    CONSTRAINT chk_status
+        CHECK (status IN ('P' , 'A'))
+);

@@ -1,0 +1,67 @@
+INSERT INTO students
+VALUES(1,'BIT/2025/041','Beatrice', 'Prior', 'F');
+
+INSERT INTO students
+VALUES(2,'BIT/2025/061','Tobias', 'Eaton', 'M');
+
+INSERT INTO students
+VALUES(3,'BIT/2025/071','Tina', 'Pureg', 'F');
+
+INSERT INTO students
+VALUES(4,'BIT/2025/042','Ansel', 'Hunter', 'M');
+
+INSERT INTO students
+VALUES(5,'BIT/2025/062','Peter', 'Miller', 'M');
+
+
+
+
+
+
+INSERT INTO attendance 
+VALUES(
+    1,
+    1,
+    TO_DATE('25/04/2026',
+    'DD/MM/YYYY'),
+    'P');
+    
+INSERT INTO attendance 
+VALUES(
+    2,
+    2,
+    TO_DATE('25/04/2026',
+    'DD/MM/YYYY'),
+    'P');
+    
+INSERT INTO attendance 
+VALUES(
+    3,
+    3,
+    TO_DATE('25/04/2026',
+    'DD/MM/YYYY'),
+    'A');
+
+INSERT INTO attendance 
+VALUES(
+    4,
+    4,
+    TO_DATE('25/04/2026',
+    'DD/MM/YYYY'),
+    'A');
+
+INSERT INTO attendance 
+VALUES(
+    5,
+    5,
+    TO_DATE('25/04/2026',
+    'DD/MM/YYYY'),
+    'P');
+
+INSERT INTO attendance VALUES (6, 1, TO_DATE('26/04/2026','DD/MM/YYYY'), 'P');
+INSERT INTO attendance VALUES (7, 2, TO_DATE('26/04/2026','DD/MM/YYYY'), 'P');
+INSERT INTO attendance VALUES (8, 3, TO_DATE('26/04/2026','DD/MM/YYYY'), 'A');
+INSERT INTO attendance VALUES (9, 4, TO_DATE('26/04/2026','DD/MM/YYYY'), 'P');
+INSERT INTO attendance VALUES (10, 5, TO_DATE('26/04/2026','DD/MM/YYYY'), 'P');
+
+
